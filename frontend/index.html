@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azərbaycan SI Strategiyası — RAG</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">
+      <i class="ri-brain-line"></i>
+      <span>SI Strategiya</span>
+    </div>
+    <div class="nav-links">
+      <a href="#">Haqqında</a>
+      <a href="#">Sənəd</a>
+      <a href="#">API</a>
+    </div>
+    <button class="nav-cta">Başla <i class="ri-arrow-right-line"></i></button>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-badge">— süni intellekt —</div>
+    <h1 class="hero-title">Azərbaycanın SI<br/>Strategiyasını<br/>Kəşf Et</h1>
+    <p class="hero-sub">2025–2028-ci illər üçün süni intellekt strategiyasını analiz edən RAG sistemi. Sual ver, mənbəyə əsaslanan cavab al.</p>
+    <button class="hero-btn" onclick="document.getElementById('ask-section').scrollIntoView({behavior:'smooth'})">
+      Sual Ver <i class="ri-arrow-down-line"></i>
+    </button>
+    <div class="hero-trust">
+      <span>Llama 3.3 70B</span>
+      <span class="dot"></span>
+      <span>FAISS Vector Store</span>
+      <span class="dot"></span>
+      <span>Cross-Encoder Reranking</span>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature-card">
+      <i class="ri-scissors-cut-line"></i>
+      <h3>Chunking</h3>
+      <p>Sənəd 500 simvollıq parçalara bölünür, 50 simvol overlap ilə kontekst qorunur.</p>
+    </div>
+    <div class="feature-card">
+      <i class="ri-node-tree"></i>
+      <h3>Embedding</h3>
+      <p>Hər parça çoxdilli model vasitəsilə 384 ölçülü vektora çevrilir.</p>
+    </div>
+    <div class="feature-card">
+      <i class="ri-bar-chart-grouped-line"></i>
+      <h3>Reranking</h3>
+      <p>Cross-Encoder modeli top-10 nəticəni yenidən qiymətləndirib ən yaxşı 3-ü seçir.</p>
+    </div>
+    <div class="feature-card">
+      <i class="ri-sparkling-line"></i>
+      <h3>Generasiya</h3>
+      <p>Llama 3.3 70B yalnız sənədə əsaslanaraq Azərbaycan dilində cavab yaradır.</p>
+    </div>
+  </section>
+
+  <section class="ask-section" id="ask-section">
+    <div class="ask-container">
+      <h2 class="ask-title">Sualını Yaz</h2>
+      <p class="ask-desc">Strategiya sənədinin 1–7-ci bölmələrinə əsasən cavab alacaqsan.</p>
+
+      <div class="input-group">
+        <i class="ri-search-line input-icon"></i>
+        <textarea
+          id="query-input"
+          class="query-input"
+          placeholder="Məs: Süni intellekt sahəsində kadr hazırlığı üçün nələr nəzərdə tutulur?"
+          rows="3"
+        ></textarea>
+      </div>
+
+      <div class="example-queries">
+        <span class="example-label">Nümunə suallar:</span>
+        <button class="example-btn" onclick="setQuery(this)">Kadr hazırlığı məqsədləri nələrdir?</button>
+        <button class="example-btn" onclick="setQuery(this)">Maliyyələşdirmə mənbələri hansılardır?</button>
+        <button class="example-btn" onclick="setQuery(this)">Qlobal trendlər haqqında məlumat ver.</button>
+      </div>
+
+      <button class="submit-btn" id="submit-btn" onclick="submitQuery()">
+        <span id="btn-text">Cavab Al</span>
+        <i class="ri-send-plane-line" id="btn-icon"></i>
+        <span class="spinner hidden" id="spinner"><i class="ri-loader-4-line spin"></i></span>
+      </button>
+
+      <div class="answer-box hidden" id="answer-box">
+        <div class="answer-header">
+          <i class="ri-robot-line"></i>
+          <span>Llama 3.3 70B cavabı</span>
+        </div>
+        <div class="answer-text" id="answer-text"></div>
+        <div class="answer-footer">
+          <i class="ri-file-text-line"></i>
+          <span>Azərbaycan Respublikasının 2025–2028-ci illər üçün Süni İntellekt Strategiyası</span>
+        </div>
+      </div>
+
+      <div class="error-box hidden" id="error-box">
+        <i class="ri-error-warning-line"></i>
+        <span id="error-text">Xəta baş verdi.</span>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-logo">
+      <i class="ri-brain-line"></i>
+      <span>SI Strategiya RAG</span>
+    </div>
+    <p>Azərbaycan Respublikası Prezidentinin 19 mart 2025-ci il tarixli 530 nömrəli Sərəncamı əsasında.</p>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
