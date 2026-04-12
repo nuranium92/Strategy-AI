@@ -1,10 +1,4 @@
----
-title: Azərbaycan SI Strategiyası RAG
-colorFrom: red
-colorTo: gray
-sdk: docker
-pinned: false
----
+
 
 # Azərbaycan SI Strategiyası — RAG Pipeline
 
