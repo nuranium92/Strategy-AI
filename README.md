@@ -3,7 +3,7 @@
 # Azərbaycan SI Strategiyası — RAG Pipeline
 
 Azərbaycan Respublikasının 2025–2028-ci illər üçün süni intellekt strategiyasını analiz edən Retrieval-Augmented Generation (RAG) sistemi. Sual ver, sənədə əsaslanan cavab al.
-
+Tıkla və Baxış at -> [Here](https://huggingface.co/spaces/nuranium92/Strategy-AI)
 ---
 
 ## RAG nədir və niyə istifadə etdik?
